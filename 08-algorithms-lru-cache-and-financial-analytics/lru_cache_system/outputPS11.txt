@@ -1,0 +1,2 @@
+Final Cache State (Most Recent -> Least Recent): D -> A -> C
+Evicted: B

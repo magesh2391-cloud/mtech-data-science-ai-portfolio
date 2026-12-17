@@ -1,0 +1,2 @@
+Cache Capacity: 3
+Operations: PUT(A,1), PUT(B,2), PUT(C,3), GET(A), PUT(D,4)
